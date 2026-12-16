@@ -37,3 +37,33 @@ class ApifyIntelClient:
 
     def analyze_woocommerce(self, stores: List[str], max_products: int = 50) -> List[Dict[str, Any]]:
         return self.run_sync("colossal_mechanism~woocommerce-store-intel-api", {"stores": stores, "maxProductsPerStore": max_products})
+
+    def audit_seo_sitemap(self, start_urls: List[str], max_pages_per_site: int = 10) -> List[Dict[str, Any]]:
+        return self.run_sync(
+            "colossal_mechanism~seo-sitemap-broken-link-api",
+            {"startUrls": [{"url": u} for u in start_urls], "maxPagesPerSite": max_pages_per_site},
+        )
+
+    def check_domain_rdap(self, domains: List[str], check_dns: bool = True, check_ssl: bool = True) -> List[Dict[str, Any]]:
+        return self.run_sync(
+            "colossal_mechanism~domain-whois-rdap-intel-api",
+            {"domains": domains, "checkDns": check_dns, "checkSsl": check_ssl},
+        )
+
+    def fetch_rss_digest(self, feed_urls: List[str], max_items_per_feed: int = 20) -> List[Dict[str, Any]]:
+        return self.run_sync(
+            "colossal_mechanism~rss-atom-news-digest-api",
+            {"feedUrls": feed_urls, "maxItemsPerFeed": max_items_per_feed, "deduplicate": True},
+        )
+
+    def pdf_to_markdown(self, pdf_urls: List[str], max_pages_per_pdf: int = 50, include_rag_chunks: bool = True) -> List[Dict[str, Any]]:
+        return self.run_sync(
+            "colossal_mechanism~pdf-to-markdown-rag-api",
+            {"pdfUrls": pdf_urls, "maxPagesPerPdf": max_pages_per_pdf, "includeRagChunks": include_rag_chunks},
+        )
+
+    def analyze_podcast_rss(self, targets: List[str], max_episodes_per_show: int = 15) -> List[Dict[str, Any]]:
+        return self.run_sync(
+            "colossal_mechanism~podcast-rss-intel-api",
+            {"targets": targets, "maxEpisodesPerShow": max_episodes_per_show, "extractSponsorLinks": True},
+        )

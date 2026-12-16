@@ -47,4 +47,25 @@ export class ApifyIntelClient {
   analyzeWooCommerce(stores, maxProductsPerStore = 50) {
     return this.runSync('colossal_mechanism~woocommerce-store-intel-api', { stores, maxProductsPerStore });
   }
+
+  auditSeoSitemap(startUrls, opts = {}) {
+    const normalized = startUrls.map((u) => (typeof u === 'string' ? { url: u } : u));
+    return this.runSync('colossal_mechanism~seo-sitemap-broken-link-api', { startUrls: normalized, ...opts });
+  }
+
+  checkDomainRdap(domains, opts = {}) {
+    return this.runSync('colossal_mechanism~domain-whois-rdap-intel-api', { domains, checkDns: true, checkSsl: true, ...opts });
+  }
+
+  fetchRssDigest(feedUrls, opts = {}) {
+    return this.runSync('colossal_mechanism~rss-atom-news-digest-api', { feedUrls, deduplicate: true, ...opts });
+  }
+
+  pdfToMarkdown(pdfUrls, opts = {}) {
+    return this.runSync('colossal_mechanism~pdf-to-markdown-rag-api', { pdfUrls, includeRagChunks: true, ...opts });
+  }
+
+  analyzePodcastRss(targets, opts = {}) {
+    return this.runSync('colossal_mechanism~podcast-rss-intel-api', { targets, extractSponsorLinks: true, ...opts });
+  }
 }
