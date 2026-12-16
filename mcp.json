@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-data-intel": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "colossal_mechanism/web-intel-rag-mcp,colossal_mechanism/email-domain-intel-api,colossal_mechanism/ats-jobs-intel-api,colossal_mechanism/shopify-store-intel-api,colossal_mechanism/woocommerce-store-intel-api"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}
