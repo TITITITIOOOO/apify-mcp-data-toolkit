@@ -6,13 +6,13 @@ Built without headless browser overhead (runs at 256 MB memory, sub-second laten
 
 ## Available Production Tools
 
-| Tool | Best For | Apify Store | Starting Price |
-|---|---|---|---|
-| **Website Intelligence, SEO/GEO & RAG Markdown** | Clean LLM Markdown, `llms.txt` / `robots.txt` / JSON-LD audit, 0–100 SEO/GEO score, tech stack | [`colossal_mechanism/web-intel-rag-mcp`](https://apify.com/colossal_mechanism/web-intel-rag-mcp) | `$3 / 1,000 URLs` |
-| **Email & Domain DNS/MX/SPF/DMARC/SSL Verifier** | Zero-SMTP B2B lead enrichment, mail host detection (Google Workspace / M365), disposable check | [`colossal_mechanism/email-domain-intel-api`](https://apify.com/colossal_mechanism/email-domain-intel-api) | `$2 / 1,000 domains` |
-| **Multi-ATS Jobs & Hiring Signals API** | Greenhouse, Lever, Ashby, SmartRecruiters & Workable structured jobs, salaries & remote flags | [`colossal_mechanism/ats-jobs-intel-api`](https://apify.com/colossal_mechanism/ats-jobs-intel-api) | `$2 / 1,000 jobs` |
-| **Shopify Store Analyzer & Product Catalog API** | Products, SKU pricing stats, collections, Klaviyo/Yotpo/Recharge apps & ad pixels | [`colossal_mechanism/shopify-store-intel-api`](https://apify.com/colossal_mechanism/shopify-store-intel-api) | `$5 / 1,000 stores` |
-| **WooCommerce Store Analyzer & Plugin Intel API** | Public WooCommerce Store API v1 + JSON-LD products, categories, WordPress plugins & ad pixels | [`colossal_mechanism/woocommerce-store-intel-api`](https://apify.com/colossal_mechanism/woocommerce-store-intel-api) | `$4 / 1,000 stores` |
+| Tool | Best For | Apify Store Actor | Ready-to-Run Public Task | Starting Price |
+|---|---|---|---|---|
+| **Website Intelligence, SEO/GEO & RAG Markdown** | Clean LLM Markdown, `llms.txt` / `robots.txt` / JSON-LD audit, 0–100 SEO/GEO score, tech stack | [`web-intel-rag-mcp`](https://apify.com/colossal_mechanism/web-intel-rag-mcp) | [`ai-rag-markdown-llms-txt-extractor`](https://apify.com/colossal_mechanism/web-intel-rag-mcp/ai-rag-markdown-llms-txt-extractor) | `$3 / 1,000 URLs` |
+| **Email & Domain DNS/MX/SPF/DMARC/SSL Verifier** | Zero-SMTP B2B lead enrichment, mail host detection (Google Workspace / M365), disposable check | [`email-domain-intel-api`](https://apify.com/colossal_mechanism/email-domain-intel-api) | [`b2b-email-mx-spf-dmarc-verifier`](https://apify.com/colossal_mechanism/email-domain-intel-api/b2b-email-mx-spf-dmarc-verifier) | `$2 / 1,000 domains` |
+| **Multi-ATS Jobs & Hiring Signals API** | Greenhouse, Lever, Ashby, SmartRecruiters & Workable structured jobs, salaries & remote flags | [`ats-jobs-intel-api`](https://apify.com/colossal_mechanism/ats-jobs-intel-api) | [`tech-company-ats-hiring-tracker`](https://apify.com/colossal_mechanism/ats-jobs-intel-api/tech-company-ats-hiring-tracker) | `$2 / 1,000 jobs` |
+| **Shopify Store Analyzer & Product Catalog API** | Products, SKU pricing stats, collections, Klaviyo/Yotpo/Recharge apps & ad pixels | [`shopify-store-intel-api`](https://apify.com/colossal_mechanism/shopify-store-intel-api) | [`shopify-apps-pixels-catalog-analyzer`](https://apify.com/colossal_mechanism/shopify-store-intel-api/shopify-apps-pixels-catalog-analyzer) | `$5 / 1,000 stores` |
+| **WooCommerce Store Analyzer & Plugin Intel API** | Public WooCommerce Store API v1 + JSON-LD products, categories, WordPress plugins & ad pixels | [`woocommerce-store-intel-api`](https://apify.com/colossal_mechanism/woocommerce-store-intel-api) | [`woocommerce-product-catalog-audit`](https://apify.com/colossal_mechanism/woocommerce-store-intel-api/woocommerce-product-catalog-audit) | `$4 / 1,000 stores` |
 
 > Also see our live [Web API Directory & Free Export CBM Calculator](https://titititioooo.github.io/tradeops-pro/apis.html).
 
