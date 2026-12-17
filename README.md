@@ -1,17 +1,15 @@
 # Zero-Browser MCP & Data Intelligence Toolkit (for Claude, Cursor, Windsurf, n8n & Dify)
 
-Drop-in **Model Context Protocol (MCP)** configuration, **n8n / Dify HTTP snippets**, and zero-dependency **Node.js / Python** clients for **10 fast, deterministic, zero-browser data extraction APIs** hosted on [Apify Store](https://apify.com/colossal_mechanism).
+Drop-in **Model Context Protocol (MCP)** configuration, **n8n / Dify HTTP snippets**, and zero-dependency **Node.js / Python** clients for **5 fast, deterministic, zero-browser data extraction APIs** live on [Apify Store](https://apify.com/colossal_mechanism).
 
 - **Zero headless browser overhead**: runs at 256 MB RAM with sub-second HTTP latency.
 - **Strict SSRF protection**: blocks private/metadata IP ranges across redirect hops.
 - **Transparent Pay-per-Event pricing**: pay only for actual extracted items or audits.
 - **Live Web Documentation & API Explorer**: [https://titititioooo.github.io/apify-mcp-data-toolkit/](https://titititioooo.github.io/apify-mcp-data-toolkit/)
 
-## Production Tool Suite (10 Zero-Browser APIs)
+## Live Production Tools (5 Active on Apify Store)
 
-### Live Now on Apify Store
-
-| Tool | Best For | Apify Store Actor | Public SEO Task | Starting Price |
+| Tool | Best For | Apify Store Actor | Ready-to-Run Public Task | Starting Price |
 |---|---|---|---|---|
 | **Website Intelligence, SEO/GEO & RAG Markdown** | Clean LLM Markdown, `llms.txt` / `robots.txt` / JSON-LD audit, 0–100 SEO/GEO score, tech stack | [`web-intel-rag-mcp`](https://apify.com/colossal_mechanism/web-intel-rag-mcp) | [`ai-rag-markdown-llms-txt-extractor`](https://apify.com/colossal_mechanism/web-intel-rag-mcp/ai-rag-markdown-llms-txt-extractor) | `$3 / 1,000 URLs` |
 | **Email & Domain DNS/MX/SPF/DMARC/SSL Verifier** | Zero-SMTP B2B lead enrichment, mail host detection (Google Workspace / M365), disposable check | [`email-domain-intel-api`](https://apify.com/colossal_mechanism/email-domain-intel-api) | [`b2b-email-mx-spf-dmarc-verifier`](https://apify.com/colossal_mechanism/email-domain-intel-api/b2b-email-mx-spf-dmarc-verifier) | `$2 / 1,000 domains` |
@@ -19,15 +17,7 @@ Drop-in **Model Context Protocol (MCP)** configuration, **n8n / Dify HTTP snippe
 | **Shopify Store Analyzer & Product Catalog API** | Products, SKU pricing stats, collections, Klaviyo/Yotpo/Recharge apps & ad pixels | [`shopify-store-intel-api`](https://apify.com/colossal_mechanism/shopify-store-intel-api) | [`shopify-apps-pixels-catalog-analyzer`](https://apify.com/colossal_mechanism/shopify-store-intel-api/shopify-apps-pixels-catalog-analyzer) | `$5 / 1,000 stores` |
 | **WooCommerce Store Analyzer & Plugin Intel API** | Public WooCommerce Store API v1 + JSON-LD products, categories, WordPress plugins & ad pixels | [`woocommerce-store-intel-api`](https://apify.com/colossal_mechanism/woocommerce-store-intel-api) | [`woocommerce-product-catalog-audit`](https://apify.com/colossal_mechanism/woocommerce-store-intel-api/woocommerce-product-catalog-audit) | `$4 / 1,000 stores` |
 
-### Wave 2 Release (Launching Dec 17, 2026)
-
-| Tool | Best For | Actor Slug | Starting Price |
-|---|---|---|---|
-| **Technical SEO Sitemap & Broken Link Auditor** | `robots.txt`, XML sitemaps, 4xx/5xx broken links, redirect chains, canonicals & 50+ tech signatures | `colossal_mechanism/seo-sitemap-broken-link-api` | `$5 / 1,000 sites` |
-| **Domain WHOIS/RDAP, Expiry Risk & SSL Monitor** | Official IANA RDAP JSON, registrar, domain age, expiry countdown, DNSSEC, transfer lock & TLS | `colossal_mechanism/domain-whois-rdap-intel-api` | `$3 / 1,000 domains` |
-| **Multi-Feed RSS, Atom & News Sitemap AI Digest** | Up to 100 RSS/Atom/News Sitemaps deduplicated into clean LLM/RAG plaintext JSON | `colossal_mechanism/rss-atom-news-digest-api` | `$2 / 1,000 feeds` |
-| **PDF URL to Clean Markdown & RAG Chunks API** | Public PDF URLs to clean Markdown, heading hierarchy, hyperlinks & page-anchored overlapping RAG chunks | `colossal_mechanism/pdf-to-markdown-rag-api` | `$5 / 1,000 PDFs` |
-| **Apple Podcasts & RSS Audio/Host Email Extractor** | Show metadata, public iTunes owner emails, MP3/M4A URLs, Podcasting 2.0 transcripts & sponsor links | `colossal_mechanism/podcast-rss-intel-api` | `$4 / 1,000 shows` |
+> **Coming Soon (Built & Queued)**: Technical SEO Sitemap & Broken Link Auditor, Domain WHOIS/RDAP & SSL Monitor, Multi-Feed RSS/Atom AI Digest, PDF URL to RAG Markdown & Chunks API, and Apple Podcasts & RSS Host Email Extractor.
 
 ## 1-Minute Setup for Claude Desktop / Cursor / Windsurf (MCP)
 

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Zero-Browser MCP &amp; Data Intelligence APIs for AI Agents | Apify Toolkit</title>
-  <meta name="description" content="10 fast, zero-browser, 256MB Pay-per-Event data APIs and MCP servers for Claude Desktop, Cursor, n8n, Dify, and RAG pipelines." />
+  <meta name="description" content="5 live zero-browser, 256MB Pay-per-Event data APIs and MCP servers for Claude Desktop, Cursor, n8n, Dify, and RAG pipelines." />
   <style>
     :root { --bg:#faf9f6; --fg:#18181b; --muted:#52525b; --card:#ffffff; --line:#e4e4e7; --accent:#15803d; --accent-soft:#f0fdf4; }
     * { box-sizing:border-box; }
@@ -23,10 +23,12 @@
     .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; display:flex; flex-direction:column; gap:8px; }
     .card-top { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
     .price { font-size:12px; font-weight:700; color:var(--accent); background:var(--accent-soft); padding:2px 8px; border-radius:4px; white-space:nowrap; flex-shrink:0; }
-    .tag-wave2 { font-size:12px; font-weight:700; color:#92400e; background:#fef3c7; padding:2px 8px; border-radius:4px; white-space:nowrap; flex-shrink:0; }
     .card h3 { font-size:15.5px; margin:0; min-width:0; overflow-wrap:anywhere; line-height:1.35; }
     .card p { font-size:14px; color:var(--muted); margin:0; flex:1; }
+    .links { display:flex; gap:14px; flex-wrap:wrap; }
     .card a { font-size:13px; font-weight:600; color:#18181b; text-decoration:underline; text-underline-offset:3px; }
+    .roadmap { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 22px; font-size:14px; color:var(--muted); }
+    .roadmap ul { margin:8px 0 0; padding-left:18px; }
     pre { background:#18181b; color:#f4f4f5; padding:18px; border-radius:10px; overflow-x:auto; font-size:13px; line-height:1.5; }
     footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
     footer a { color:var(--fg); }
@@ -50,56 +52,42 @@
       <div class="card">
         <div class="card-top"><h3>Website Intel, SEO/GEO &amp; RAG Markdown</h3><span class="price">$3 / 1K URLs</span></div>
         <p>Extract clean LLM-ready Markdown, audit llms.txt, robots.txt, JSON-LD, meta tags, tech stack, and 0–100 SEO/GEO score.</p>
-        <a href="https://apify.com/colossal_mechanism/web-intel-rag-mcp">Open Actor &rarr;</a>
+        <div class="links">
+          <a href="https://apify.com/colossal_mechanism/web-intel-rag-mcp">Actor &rarr;</a>
+          <a href="https://apify.com/colossal_mechanism/web-intel-rag-mcp/ai-rag-markdown-llms-txt-extractor">Sample Task &rarr;</a>
+        </div>
       </div>
       <div class="card">
         <div class="card-top"><h3>Email &amp; Domain DNS/MX/SPF/DMARC/SSL</h3><span class="price">$2 / 1K domains</span></div>
         <p>Zero-SMTP B2B domain and email verifier detecting Google Workspace, M365, disposable providers, SPF/DMARC, and TLS expiry.</p>
-        <a href="https://apify.com/colossal_mechanism/email-domain-intel-api">Open Actor &rarr;</a>
+        <div class="links">
+          <a href="https://apify.com/colossal_mechanism/email-domain-intel-api">Actor &rarr;</a>
+          <a href="https://apify.com/colossal_mechanism/email-domain-intel-api/b2b-email-mx-spf-dmarc-verifier">Sample Task &rarr;</a>
+        </div>
       </div>
       <div class="card">
         <div class="card-top"><h3>Multi-ATS Jobs &amp; Hiring Signals</h3><span class="price">$2 / 1K jobs</span></div>
         <p>Structured job postings, salaries, locations, and remote flags directly from Greenhouse, Lever, Ashby, SmartRecruiters, and Workable.</p>
-        <a href="https://apify.com/colossal_mechanism/ats-jobs-intel-api">Open Actor &rarr;</a>
+        <div class="links">
+          <a href="https://apify.com/colossal_mechanism/ats-jobs-intel-api">Actor &rarr;</a>
+          <a href="https://apify.com/colossal_mechanism/ats-jobs-intel-api/tech-company-ats-hiring-tracker">Sample Task &rarr;</a>
+        </div>
       </div>
       <div class="card">
         <div class="card-top"><h3>Shopify Store &amp; Catalog Analyzer</h3><span class="price">$5 / 1K stores</span></div>
         <p>Zero-browser extraction of Shopify products, SKU pricing stats, collections, installed apps (Klaviyo/Yotpo/Recharge), and ad pixels.</p>
-        <a href="https://apify.com/colossal_mechanism/shopify-store-intel-api">Open Actor &rarr;</a>
+        <div class="links">
+          <a href="https://apify.com/colossal_mechanism/shopify-store-intel-api">Actor &rarr;</a>
+          <a href="https://apify.com/colossal_mechanism/shopify-store-intel-api/shopify-apps-pixels-catalog-analyzer">Sample Task &rarr;</a>
+        </div>
       </div>
       <div class="card">
         <div class="card-top"><h3>WooCommerce Store &amp; Plugin Intel</h3><span class="price">$4 / 1K stores</span></div>
         <p>Public WooCommerce Store API v1 and JSON-LD catalog extractor with category counts, WordPress plugins, and ad pixel detection.</p>
-        <a href="https://apify.com/colossal_mechanism/woocommerce-store-intel-api">Open Actor &rarr;</a>
-      </div>
-    </div>
-
-    <h2>Wave 2 Suite (Scheduled Release · Dec 17, 2026)</h2>
-    <div class="grid">
-      <div class="card">
-        <div class="card-top"><h3>SEO Sitemap &amp; Broken Link Auditor</h3><span class="tag-wave2">Wave 2</span></div>
-        <p>robots.txt, XML sitemaps, 4xx/5xx broken links, redirect chains, canonicals, and 50+ tech fingerprints.</p>
-        <a href="https://apify.com/colossal_mechanism/seo-sitemap-broken-link-api">Actor Page &rarr;</a>
-      </div>
-      <div class="card">
-        <div class="card-top"><h3>Domain WHOIS/RDAP &amp; SSL Monitor</h3><span class="tag-wave2">Wave 2</span></div>
-        <p>Official IANA RDAP JSON lookup with registrar, domain age, expiry countdown risk, DNSSEC, transfer lock, and live TLS.</p>
-        <a href="https://apify.com/colossal_mechanism/domain-whois-rdap-intel-api">Actor Page &rarr;</a>
-      </div>
-      <div class="card">
-        <div class="card-top"><h3>Multi-Feed RSS, Atom &amp; News Digest</h3><span class="tag-wave2">Wave 2</span></div>
-        <p>Aggregate up to 100 RSS/Atom/News Sitemaps into deduplicated, HTML-stripped AI/RAG JSON digests.</p>
-        <a href="https://apify.com/colossal_mechanism/rss-atom-news-digest-api">Actor Page &rarr;</a>
-      </div>
-      <div class="card">
-        <div class="card-top"><h3>PDF URL to RAG Markdown &amp; Chunks</h3><span class="tag-wave2">Wave 2</span></div>
-        <p>Convert public PDF URLs into clean Markdown, metadata, hyperlinks, and overlapping page-anchored RAG chunks.</p>
-        <a href="https://apify.com/colossal_mechanism/pdf-to-markdown-rag-api">Actor Page &rarr;</a>
-      </div>
-      <div class="card">
-        <div class="card-top"><h3>Apple Podcasts &amp; RSS Audio/Host Intel</h3><span class="tag-wave2">Wave 2</span></div>
-        <p>Extract podcast metadata, public iTunes owner emails, MP3/M4A enclosure URLs, transcripts, and sponsor signals.</p>
-        <a href="https://apify.com/colossal_mechanism/podcast-rss-intel-api">Actor Page &rarr;</a>
+        <div class="links">
+          <a href="https://apify.com/colossal_mechanism/woocommerce-store-intel-api">Actor &rarr;</a>
+          <a href="https://apify.com/colossal_mechanism/woocommerce-store-intel-api/woocommerce-product-catalog-audit">Sample Task &rarr;</a>
+        </div>
       </div>
     </div>
 
@@ -124,6 +112,18 @@
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"urls": ["https://apify.com"], "includeMarkdown": true}'</pre>
+
+    <h2>Upcoming Roadmap</h2>
+    <div class="roadmap">
+      Built and queued for upcoming Store slots:
+      <ul>
+        <li>Technical SEO Sitemap, Broken Link &amp; Redirect Chain Auditor</li>
+        <li>Domain WHOIS/RDAP Age, Expiry Risk, DNSSEC &amp; SSL Monitor</li>
+        <li>Multi-Feed RSS, Atom &amp; News Sitemap AI Digest</li>
+        <li>PDF URL to Clean RAG Markdown &amp; Overlapping Chunks API</li>
+        <li>Apple Podcasts &amp; RSS Audio, Host Email &amp; Sponsor Extractor</li>
+      </ul>
+    </div>
 
     <footer>
       <span>MIT Licensed SDK &amp; MCP Config</span>
