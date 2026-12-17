@@ -1,0 +1,22 @@
+# Zero-Browser MCP & Data Intelligence Toolkit
+
+> 10 fast, deterministic, 256MB zero-browser data extraction APIs hosted on Apify Store with Pay-per-Event pricing, strict SSRF protection, and drop-in MCP / Node.js / Python / n8n / Dify integration.
+
+## Live Production APIs
+- Website Intelligence, SEO/GEO & RAG Markdown: https://apify.com/colossal_mechanism/web-intel-rag-mcp
+- Email & Domain DNS/MX/SPF/DMARC/SSL Verifier: https://apify.com/colossal_mechanism/email-domain-intel-api
+- Multi-ATS Jobs & Hiring Signals (Greenhouse, Lever, Ashby, SmartRecruiters, Workable): https://apify.com/colossal_mechanism/ats-jobs-intel-api
+- Shopify Store Analyzer & Product Catalog API: https://apify.com/colossal_mechanism/shopify-store-intel-api
+- WooCommerce Store Analyzer & Plugin Intel API: https://apify.com/colossal_mechanism/woocommerce-store-intel-api
+
+## Wave 2 APIs (Launching Dec 17, 2026)
+- Technical SEO Sitemap & Broken Link Auditor: https://apify.com/colossal_mechanism/seo-sitemap-broken-link-api
+- Domain WHOIS/RDAP, Expiry Risk & SSL Monitor: https://apify.com/colossal_mechanism/domain-whois-rdap-intel-api
+- Multi-Feed RSS, Atom & News Sitemap AI Digest: https://apify.com/colossal_mechanism/rss-atom-news-digest-api
+- PDF URL to Clean Markdown & RAG Chunks API: https://apify.com/colossal_mechanism/pdf-to-markdown-rag-api
+- Apple Podcasts & RSS Audio, Host Email & Sponsor Extractor: https://apify.com/colossal_mechanism/podcast-rss-intel-api
+
+## SDK & MCP Config
+- GitHub Repository: https://github.com/TITITITIOOOO/apify-mcp-data-toolkit
+- MCP Config JSON: https://raw.githubusercontent.com/TITITITIOOOO/apify-mcp-data-toolkit/main/mcp.json
+- Glama Metadata: https://raw.githubusercontent.com/TITITITIOOOO/apify-mcp-data-toolkit/main/glama.json
